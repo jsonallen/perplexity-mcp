@@ -7,11 +7,15 @@ startCommand:
     type: object
     required:
       - perplexityApiKey
+      # PERPLEXITY_URL is optional, so not adding to required.
     properties:
       perplexityApiKey:
         type: string
         description: The API key for the Perplexity AI server.
+      perplexityUrl:
+        type: string
+        description: The URL for the Perplexity AI server. Defaults to https://api.perplexity.ai/chat/completions if not provided.
   commandFunction:
     # A function that produces the CLI command to start the MCP on stdio.
     |-
-    config => ({ command: 'uv', args: ['run', 'perplexity-mcp'], env: { PERPLEXITY_API_KEY: config.perplexityApiKey } })
+    config => ({ command: 'uv', args: ['run', 'perplexity-mcp'], env: { PERPLEXITY_API_KEY: config.perplexityApiKey, PERPLEXITY_URL: config.perplexityUrl } })

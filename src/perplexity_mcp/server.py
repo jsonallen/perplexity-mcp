@@ -111,7 +111,8 @@ async def call_tool(
 
 async def call_perplexity(query: str, recency: str) -> str:
 
-    url = "https://api.perplexity.ai/chat/completions"
+    # Get the PERPLEXITY_URL from environment variable or use default
+    url = os.getenv("PERPLEXITY_URL", "https://api.perplexity.ai/chat/completions")
 
     # Get the model from environment variable or use "sonar" as default
     model = os.getenv("PERPLEXITY_MODEL", "sonar")

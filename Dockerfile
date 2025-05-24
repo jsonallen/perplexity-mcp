@@ -7,6 +7,8 @@ WORKDIR /app
 
 # Enable bytecode compilation
 ENV UV_COMPILE_BYTECODE=1
+ARG PERPLEXITY_URL_ARG=https://api.perplexity.ai/chat/completions
+ENV PERPLEXITY_URL=$PERPLEXITY_URL_ARG
 
 # Copy the pyproject.toml to install dependencies
 COPY pyproject.toml /app/pyproject.toml

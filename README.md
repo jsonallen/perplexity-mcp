@@ -84,6 +84,7 @@ Optional environment variables:
   - `sonar`: 128k context - Default model
   - `r1-1776`: 128k context - Alternative architecture
 
+- `PERPLEXITY_URL`: Allows overriding the default Perplexity API URL. If not set, the server will use `https://api.perplexity.ai/chat/completions`. Set this variable if you need to use a different API endpoint.
 And updated list of models is avaiable (here)[https://docs.perplexity.ai/guides/model-cards]
 
 ### Cursor & Claude Desktop Installation
