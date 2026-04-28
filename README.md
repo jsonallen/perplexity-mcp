@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jsonallen-perplexity-mcp-badge.png)](https://mseep.ai/app/jsonallen-perplexity-mcp)
+
 # perplexity-mcp MCP server
 
 [![smithery badge](https://smithery.ai/badge/perplexity-mcp)](https://smithery.ai/server/perplexity-mcp)
