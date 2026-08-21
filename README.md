@@ -1,6 +1,6 @@
 # perplexity-mcp MCP server
 
-[![smithery badge](https://smithery.ai/badge/perplexity-mcp)](https://smithery.ai/server/perplexity-mcp)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.jsonallen/perplexity-mcp.svg)](https://skillselion.com/mcp/tool/io.github.jsonallen/perplexity-mcp)
 
 A Model Context Protocol (MCP) server that provides web search functionality using [Perplexity AI's](https://www.perplexity.ai/) API. Works with the [Anthropic](https://www.anthropic.com/news/model-context-protocol) Claude desktop client.
 
